@@ -1,7 +1,7 @@
-# Welcome to the DeepVesselNet Datasets Wiki!
+## Welcome to the DeepVesselNet Datasets Page!
 
 We experimented on three main datasets using DeepVesselNet
-## Synthetic Dataset 
+### Synthetic Dataset
 This dataset is generated and used for transfer learning. This includes 136 examples of size (325 × 304 × 600). Each example has the following volumes
 
 1. **raw volume** which represents the raw intensities. [download here](https://syncandshare.lrz.de/dl/fiGhETaSTNuh52VwYXhmfjAU)
