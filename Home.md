@@ -12,7 +12,7 @@ This dataset is generated and used for transfer learning can be found here. This
 6. *radius volume* which gives the radius of the vessels along the centerlines.
 
 Kindly cite the paper below in case you use any of the resources in this repository:
-'''
+```
 @article{DBLP:journals/corr/abs-1803-09340,
   author    = {Giles Tetteh and
                Velizar Efremov and
@@ -35,4 +35,4 @@ Kindly cite the paper below in case you use any of the resources in this reposit
   biburl    = {https://dblp.org/rec/bib/journals/corr/abs-1803-09340},
   bibsource = {dblp computer science bibliography, https://dblp.org}
 }
-'''
+```
