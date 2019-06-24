@@ -11,7 +11,14 @@ This dataset is generated and used for transfer learning. This includes 136 exam
 5. **bif volume** which is a binary bifurcation mask of blocks around the bifurcation points (splitting points in above points volume) with one representing bifurcations.
 6. **radius volume** which gives the radius of the vessels along the centerlines.
 
-Kindly cite the paper below in case you use any of the resources in this repository:
+### Time-of-flight (TOF) Magnetic Resonance Angiography (MRA) Data.
+This is a real clinical data consisting of 20 training and 20 test sets. Further description and download links will be provided very soon!
+
+
+### Synchrotron Radiation X-ray Tomographic Microscopy
+This data is made up of CTA scans of mice brains. Further description and download links will be provided very soon!
+
+For a detailed description of the datasets kindly read the paper below and also cite the same paper in case you use any of the resources in this repository.
 ```
 @article{DBLP:journals/corr/abs-1803-09340,
   author    = {Giles Tetteh and
@@ -36,5 +43,3 @@ Kindly cite the paper below in case you use any of the resources in this reposit
   bibsource = {dblp computer science bibliography, https://dblp.org}
 }
 ```
-### TOF MRA Data
-This is a real clinical data consisting of 20 training and 20 test sets. Further description and download links will be provided very soon!
