@@ -1,0 +1,37 @@
+# Welcome to the DeepVesselNet wiki!
+
+We experimented on three main datasets using DeepVesselNet
+## Synthetic Dataset 
+This dataset is generated and used for transfer learning can be found here. This includes 136 examples of size (325 × 304 × 600). Each example has
+
+1. *raw volume* which represents the raw intensities.
+2. *seg volume* which is the binary segmentation (ground truth) of the vessels (one representing vessels).
+3. *centerline volume* which is a binary segmentation (ground truth) of the centerlines (one representing centerlines).
+4. *points volume* which is a volume containing points. the value representing the number of edges per each point. points with values 3 and above are considered as splitting points.
+5. *bif volume* which is a binary bifurcation mask of blocks around the bifurcation points (splitting points in above points volume) with one representing bifurcations.
+6. *radius volume* which gives the radius of the vessels along the centerlines.
+
+Kindly cite the paper below in case you use any of the resources in this repository:
+
+@article{DBLP:journals/corr/abs-1803-09340,
+  author    = {Giles Tetteh and
+               Velizar Efremov and
+               Nils D. Forkert and
+               Matthias Schneider and
+               Jan Kirschke and
+               Bruno Weber and
+               Claus Zimmer and
+               Marie Piraud and
+               Bjoern H. Menze},
+  title     = {DeepVesselNet: Vessel Segmentation, Centerline Prediction, and Bifurcation
+               Detection in 3-D Angiographic Volumes},
+  journal   = {CoRR},
+  volume    = {abs/1803.09340},
+  year      = {2018},
+  url       = {http://arxiv.org/abs/1803.09340},
+  archivePrefix = {arXiv},
+  eprint    = {1803.09340},
+  timestamp = {Mon, 13 Aug 2018 16:48:46 +0200},
+  biburl    = {https://dblp.org/rec/bib/journals/corr/abs-1803-09340},
+  bibsource = {dblp computer science bibliography, https://dblp.org}
+}
