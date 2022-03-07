@@ -10,6 +10,7 @@ This dataset is generated and used for transfer learning. This includes 136 exam
 4. **points volume** which is a volume containing points. the value representing the number of edges per each point. points with values 3 and above are considered as splitting points. [download here](https://syncandshare.lrz.de/dl/fi2w4j7CzsNGqoRv7VkSq7k3)
 5. **bifurcation volume** which is a binary bifurcation mask of blocks around the bifurcation points (splitting points in above points volume) with one representing bifurcations. [download here](https://syncandshare.lrz.de/dl/fiGhETaSTNuh52VwYXhmfjAU)
 6. **radius volume** which gives the radius of the vessels along the centerlines. [download here](https://syncandshare.lrz.de/dl/fiXUGQ5rjKtzMbtekPorVy1t)
+7. **graph vtk files** which contains the vtk graph files used in generating the volumetric images. [download here](https://syncandshare.lrz.de/dl/fiBiLSqZeMY6edqzCL8CMBHg/vtk.dir)
 
 ### Time-of-flight (TOF) Magnetic Resonance Angiography (MRA) Data.
 This is a real clinical data consisting of 20 training and 20 test sets. Further description and download links will be provided very soon!
