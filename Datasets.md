@@ -21,26 +21,22 @@ This data is made up of CTA scans of mice brains. Further description and downlo
 
 For a detailed description of the datasets kindly read the paper below and also cite the same paper in case you use any of the resources in this repository.
 ```
-@article{DBLP:journals/corr/abs-1803-09340,
-  author    = {Giles Tetteh and
-               Velizar Efremov and
-               Nils D. Forkert and
-               Matthias Schneider and
-               Jan Kirschke and
-               Bruno Weber and
-               Claus Zimmer and
-               Marie Piraud and
-               Bjoern H. Menze},
-  title     = {DeepVesselNet: Vessel Segmentation, Centerline Prediction, and Bifurcation
-               Detection in 3-D Angiographic Volumes},
-  journal   = {CoRR},
-  volume    = {abs/1803.09340},
-  year      = {2018},
-  url       = {http://arxiv.org/abs/1803.09340},
-  archivePrefix = {arXiv},
-  eprint    = {1803.09340},
-  timestamp = {Mon, 13 Aug 2018 16:48:46 +0200},
-  biburl    = {https://dblp.org/rec/bib/journals/corr/abs-1803-09340},
-  bibsource = {dblp computer science bibliography, https://dblp.org}
+@ARTICLE{10.3389/fnins.2020.592352,
+  
+AUTHOR={Tetteh, Giles and Efremov, Velizar and Forkert, Nils D. and Schneider, Matthias and Kirschke, Jan and Weber, Bruno and Zimmer, Claus and Piraud, Marie and Menze, Björn H.},   
+	 
+TITLE={DeepVesselNet: Vessel Segmentation, Centerline Prediction, and Bifurcation Detection in 3-D Angiographic Volumes},      
+	
+JOURNAL={Frontiers in Neuroscience},      
+	
+VOLUME={14},      
+	
+YEAR={2020},      
+	  
+URL={https://www.frontiersin.org/article/10.3389/fnins.2020.592352},       
+	
+DOI={10.3389/fnins.2020.592352},      
+	
+ISSN={1662-453X}
 }
 ```
